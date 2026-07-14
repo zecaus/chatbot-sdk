@@ -63,7 +63,7 @@
     "@types/react-syntax-highlighter": "^15.5.13",
     "eslint": "^7.32.0",
     "eslint-config-openassistantgpt": "workspace:*",
-    "jsdom": "^24.1.0",
+    "jsdom": "^29.1.1",
     "msw": "2.3.1",
     "react-dom": "^18",
     "tsup": "^7.2.0",
